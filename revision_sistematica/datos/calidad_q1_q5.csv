@@ -1,0 +1,103 @@
+﻿ID,Estado final,Fase de lectura,Título,Q1 Datos descritos/accesibles,Q2 Baselines estadísticos o naive,Q3 Validación temporal sin fuga,Q4 Métrica escalada apta para intermitencia,Q5 Prueba de significancia o varias corridas,Puntaje calidad (0-5),Calidad / riesgo de sesgo (texto completo),Nota de decisión
+74,Incluido,v4 (prioritarios),A Novel Tokenization-Free GPT-2 Mechanism for Intermittent Demand Forecasting,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener
+206,Incluido,v4 (prioritarios),LMGL-WD: LLM-Guided Multi-Task Graph Learning for Category-Level Warehouse Demand Prediction in E-Commerce,No,No,Sí,No,No,1,Baja (1/5),Mantener
+296,Incluido,v4 (prioritarios),CEDAR: Controlled and Event-Driven Demand Forecasting via Residual Decomposition,Sí,No,Sí,No,No,2,Baja (2/5),Mantener (revisar criterio E7 en validación)
+464,Excluido (texto completo),v4 (prioritarios),LLM-Stochastic Optimization Framework: Intelligent Supply Chain Planning with Uncertainty-Aware Inventory Control,No,No,Sí,No,No,1,Baja (1/5),"Excluir (E5: manufactura, no consumo masivo)"
+54,Incluido,v4 (prioritarios),Humans vs. large language models: Judgmental forecasting in an era of advanced AI,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener (LLM aplicado a demanda de consumo masivo)
+501,Incluido,v4 (prioritarios),ChronosX: Adapting Pretrained Time Series Models with Exogenous Variables,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener (antecedente metodológico clave)
+1145,Incluido,v4 (prioritarios),Optimization of a Comprehensive Sequence Forecasting Framework Based on DAE-LSTM Algorithm,Sí,No,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+6,Excluido (texto completo),v4 (prioritarios),Class-Conditional Allocation of Forecasting Models for Retail Inventory Replenishment: Evidence from an ABC-Segmented Hardware Portfolio,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),"Excluir (E5: ferretería, no consumo masivo)"
+19,Incluido,v5 (OA no prioritarios),An IoT-Driven Hybrid Stacking Ensemble with Deep Meta-Learning for Vending Machine Sales Forecasting,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener (vending de alimentos y bebidas)
+21,Incluido,v5 (OA no prioritarios),DEVELOPMENT OF THE 3DSCO MODEL USING LONG SHORT-TERM MEMORY AND REINFORCEMENT LEARNING FOR SUPPLY CHAIN MANAGEMENT IN DROPSHIPPING-BASED ONLINE BUSINESSES,Sí,Sí,No,No,No,2,Baja (2/5),Mantener (e-commerce de moda; revisar)
+23,Incluido,v5 (OA no prioritarios),A Machine Learning Framework: E-Commerce Retail Sales Forecasting with External Weather Features,No,No,Sí,No,Sí,2,Baja (2/5),Mantener
+32,Incluido,v5 (OA no prioritarios),Hybrid graph attention network-LSTM models for causal-aware supply chain forecasting,Sí,No,No,No,Sí,2,Baja (2/5),Mantener
+36,Incluido,v5 (OA no prioritarios),MULTI-SKU RETAIL SALES FORECASTING WITH FP-GROWTH ASSOCIATION-RULE FEATURES: A COMPARATIVE STUDY OF ECHO STATE NETWORK AND LSTM,No,No,Sí,No,No,1,Baja (1/5),Mantener
+49,Incluido,v5 (OA no prioritarios),Multi dataset LSTM analysis for accurate and sustainable supply chain forecasting,Sí,No,Sí,No,No,2,Baja (2/5),Mantener
+53,Incluido,v5 (OA no prioritarios),Comparative Evaluation of Transformer-Based and Hybrid Deep Learning Architectures for Supply Chain Demand Forecasting,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+75,Incluido,v5 (OA no prioritarios),A Comparative Study of Forecasting Models Using the Temporal Fusion Transformer in Pharmacy Chain Sales Systems,No,No,Sí,Sí,No,2,Baja (2/5),Mantener
+103,Incluido,v5 (OA no prioritarios),Enhancing Demand Forecasting Using the Formicary Zebra Optimization with Distributed Attention Guided Deep Learning Model,No,No,No,No,No,0,Baja (0/5),Mantener (moda como retail de consumo; revisar en validación)
+113,Incluido,v5 (OA no prioritarios),GAN-Based Demand Forecasting and Anomaly Detection in Cold Chain Logistics,No,Sí,Sí,No,No,2,Baja (2/5),Mantener (distribución de perecibles)
+133,Incluido,v5 (OA no prioritarios),A systematic benchmarking pipeline for demand forecasting and inventory-aware supply chain decision support,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+148,Incluido,v5 (OA no prioritarios),Knowledge graph-enhanced deep learning for pharmaceutical demand forecasting,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+154,Incluido,v5 (OA no prioritarios),An Interpretable LSTM Encoder-Decoder Framework with Top-Down Reconciliation for Hierarchical Retail Sales Forecasting,Sí,Sí,No,No,No,2,Baja (2/5),Mantener
+167,Incluido,v5 (OA no prioritarios),Kolmogorov–Arnold Networks for Daily Apparel Retail Demand Forecasting: A Comparative Evaluation Across Forecasting Models,No,Sí,Sí,Sí,Sí,4,Alta (4/5),Mantener (moda como retail de consumo; revisar en validación)
+207,Incluido,v5 (OA no prioritarios),Hybrid LSTM-DGWO Framework for Forecasting Insulin Aspart Demand: A Case Study of NovoRapid in the Pharmaceutical Supply Chain,No,Sí,Sí,No,No,2,Baja (2/5),Mantener (farmacéutico; revisar canal no hospitalario)
+210,Incluido,v5 (OA no prioritarios),"Fresh food retail satisfaction and sales forecasts: digital integration for sustainability in Guiyang, China",No,No,No,No,No,0,Baja (0/5),Mantener (calidad baja; pronóstico secundario)
+212,Incluido,v5 (OA no prioritarios),Intelligent Decision Model for Demand Forecasting and Supply Chain Co-ordination in Cross-Border E-Commerce,No,Sí,Sí,No,No,2,Baja (2/5),Mantener (revisar sector: moda y hogar)
+213,Incluido,v5 (OA no prioritarios),Hybrid machine learning forecasting for resilient and sustainable pharmaceutical supply chains under regulatory and seasonal disruption,No,Sí,Sí,No,Sí,3,Media (3/5),Mantener
+241,Incluido,v5 (OA no prioritarios),Attention-Based LSTM Model for Customer Demand Forecasting in Digital Retail Management Systems,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+268,Incluido,v4 (prioritarios),Forecasting Intermittent Sales in Fashion Retail: A Two-Stage Machine Learning Approach,Sí,Sí,Sí,Sí,No,4,Alta (4/5),Mantener (moda como retail de consumo; revisar en validación)
+277,Incluido,v5 (OA no prioritarios),Supply chain demand forecasting method based on Seq2Seq with attention,No,Sí,Sí,No,Sí,3,Media (3/5),"Mantener (revisar sector: industrial/agrícola, posible E5)"
+289,Incluido,v5 (OA no prioritarios),"Comparative Evaluation of XGBoost, LSTM, and Benchmark Models for Retail Demand Forecasting",Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+290,Incluido,v5 (OA no prioritarios),Sales Forecasting in E-commerce Scenarios Based on Improved Bidirectional Long Short-Term Memory Network,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+302,Incluido,v5 (OA no prioritarios),Mitigating the Bullwhip Effect in Art-Animated Consumer Goods Inventory Decisions Using LSTM Time Series Prediction: A Simulation Study of Art-Derived FMCG Supply Chains,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+312,Incluido,v5 (OA no prioritarios),"Federated Learning for Sustainable and Environmental, Social, and Governance-Aligned Supply Chain Forecasting in the Digital Economy: Prescriptive and Autonomous Analytics in Emerging Markets",Sí,No,No,No,No,1,Baja (1/5),Mantener (revisar: texto parcial y multisectorial)
+313,Incluido,v4 (prioritarios),Neuro-Symbolic refinement for intermittent time series forecasting: A gating approach,Sí,Sí,Sí,Sí,No,4,Alta (4/5),Mantener
+352,Incluido,v5 (OA no prioritarios),Research on E-commerce Inventory Optimization Based on Attention-Enhanced LSTM Forecasting and Intelligent Planning,No,Sí,No,No,Sí,2,Baja (2/5),Mantener
+361,Incluido,v5 (OA no prioritarios),Optimizing Inventory Management In Retail With Hybrid Genetic Algorithms And LSTM,No,Sí,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+365,Incluido,v5 (OA no prioritarios),Meta-LLSTM: meta-learning enhanced learnable LSTM for retail sales forecasting,No,Sí,No,No,Sí,2,Baja (2/5),Mantener
+366,Incluido,v5 (OA no prioritarios),A Deep Learning-Based Demand Forecasting-Based Inventory Optimization Method for Multi-Level Supply Chains,No,No,Sí,No,No,1,Baja (1/5),Mantener (revisar: datos simulados)
+372,Incluido,v5 (OA no prioritarios),From Prediction to Diagnostic Support: A Data-Driven System for Retail Demand Forecasting and Inventory Risk Assessment,No,Sí,Sí,Sí,Sí,4,Alta (4/5),Mantener
+384,Incluido,v5 (OA no prioritarios),Leveraging Neural Autoregressive Distribution Estimators (NADE) for Retail Demand Forecasting,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener (RNN como comparador; cumple IC3)
+392,Excluido (texto completo),v4 (prioritarios),Forecasting continuous and intermittent demand: A segmented empirical benchmarking framework for mixed-demand portfolios,Sí,Sí,Sí,No,Sí,4,Alta (4/5),"Excluir (E5: repuestos/bicicletas, no consumo masivo)"
+421,Incluido,v5 (OA no prioritarios),Forecasting Big Mart Sales Using Recurrent Neural Networks Enhanced with Explainable AI Techniques,Sí,Sí,No,No,No,2,Baja (2/5),Mantener (calidad baja; dataset transversal)
+447,Incluido,v5 (OA no prioritarios),Frugal machine learning for pharmaceutical SME supply chain resilience: a real empirical case study,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+452,Incluido,v5 (OA no prioritarios),Adaptive Deep Learning Ensemble for Supply Chain Demand Forecasting,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+459,Incluido,v4 (prioritarios),Research on a Multi-Level Retail Demand Forecasting Method Based on the HiCAF-TSF Framework,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+496,Incluido,v5 (OA no prioritarios),An Integrated Deep Learning and Multi-Objective Pareto Optimization Framework for Retail Supply Chains,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener
+499,Incluido,v5 (OA no prioritarios),Forecasting Product Demand Using The N-Beats Model In Retail Management,No,Sí,No,No,No,1,Baja (1/5),Mantener (RNN como comparador; cumple IC3)
+77,Excluido (texto completo),v5 (OA no prioritarios),"Smarter Chains, Safer Medicines: From Predictive Failures to Algorithmic Fixes in Global Pharmaceutical Logistics",No,Sí,Sí,No,No,2,Baja (2/5),"Excluir (E5: manufactura/logística farmacéutica, no consumo masivo)"
+92,Excluido (texto completo),v5 (OA no prioritarios),A Hybrid TCN-LSTM-Attention Model for Accurate Sales Forecasting,Sí,Sí,Sí,No,No,3,Media (3/5),"Excluir (E6: pronóstico de precios agrícolas, no de demanda)"
+159,Incluido,v4 (prioritarios),Scenario Predict-then-Optimize for Data-Driven Online Inventory Routing,No,Sí,Sí,No,Sí,3,Media (3/5),Mantener
+166,Incluido,v5 (OA no prioritarios),Demand Forecasting for Cross-border Retail Commodities in the New Retail Era: A Hybrid Model Integrating Temporal Granularity and Categorical Dynamics,No,Sí,No,No,No,1,Baja (1/5),Mantener (calidad baja; revisar sector)
+197,Incluido,v5 (OA no prioritarios),Bayesian Optimization of LSTM-Driven Cold Chain Warehouse Demand Forecasting Application and Optimization,No,Sí,No,No,No,1,Baja (1/5),Mantener (revisar sector: almacenamiento en frío)
+267,Incluido,v5 (OA no prioritarios),Research on E-Commerce Inventory Sales Forecasting Model Based on ARIMA and LSTM Algorithm,No,Sí,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+291,Incluido,v5 (OA no prioritarios),Product Demand Forecasting Method Based on Spatiotemporal Hypergraph Attention Network,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener (RNN como comparador; cumple IC3)
+347,Incluido,v5 (OA no prioritarios),Explainable dual LSTM-autoencoders with exogenous features for anomaly detection and supply chain forecasting,Sí,Sí,No,Sí,Sí,4,Alta (4/5),Mantener
+364,Incluido,v5 (OA no prioritarios),"Retail Demand Forecasting: A Comparative Analysis of Deep Neural Networks and the Proposal of LSTMixer, a Linear Model Extension",Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+431,Incluido,v5 (OA no prioritarios),A Residual-Corrected Hybrid ARIMA–CNN–LSTM Framework for High-Accuracy Tobacco Sales Forecasting in Regulated Markets,No,Sí,Sí,No,Sí,3,Media (3/5),Mantener (tabaco como FMCG; revisar)
+441,Incluido,v5 (OA no prioritarios),E-commerce Demand Forecasting Based on Considering Hysteresis BiLSTM-Attention Model,No,No,Sí,No,No,1,Baja (1/5),Mantener
+526,Incluido,v5 (OA no prioritarios),Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study,Sí,No,No,No,Sí,2,Baja (2/5),Mantener
+641,Incluido,v5 (OA no prioritarios),A Hybrid HW-RFR Forecasting Model: Case of Moroccan Pharmaceutical sector; [Un Modelo Híbrido de Previsión HW-RFR: El caso del sector farmacéutico marroquí],No,Sí,Sí,No,No,2,Baja (2/5),Mantener (RNN como comparador; cumple IC3)
+672,Incluido,v5 (OA no prioritarios),Optimization of Forecasting Performance in the Retail Sector Using Artificial Intelligence †,Sí,Sí,No,No,No,2,Baja (2/5),Mantener
+715,Excluido (texto completo),v5 (OA no prioritarios),FedSalesNet: A Federated Learning–Inspired Deep Neural Framework for Decentralized Multi-Store Sales Forecasting,Sí,Sí,Sí,No,No,3,Media (3/5),"Excluir (E5: muebles/oficina, no consumo masivo)"
+796,Incluido,v5 (OA no prioritarios),Optimization of Deep Learning Models for Dynamic Market Behavior Prediction,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener
+825,Incluido,v5 (OA no prioritarios),Bayesian-Optimized Ensemble Deep Learning Models for Demand Forecasting in the Volatile Situations: A Case Study of grocery Demand during Covid-19 Outbreaks,No,Sí,Sí,No,Sí,3,Media (3/5),Mantener
+836,Incluido,v5 (OA no prioritarios),Temporal Fusion Transformer for Multi-Horizon Probabilistic Forecasting of Weekly Retail Sales,Sí,No,Sí,No,Sí,3,Media (3/5),Mantener
+864,Incluido,v5 (OA no prioritarios),"An Integrated Hypothesis-Based Evaluation of Meta-Learning, Behavioral Analysis, and Inventory Correction in Retail Forecasting",No,Sí,Sí,Sí,Sí,4,Alta (4/5),Mantener
+909,Incluido,v5 (OA no prioritarios),Sales forecasting for retail stores using hybrid neural networks and sales-affecting variables,No,No,No,No,No,0,Baja (0/5),Mantener (calidad baja)
+915,Incluido,v5 (OA no prioritarios),Isfahan Artificial Intelligence Event 2023: Drug Demand Forecasting,No,Sí,No,No,No,1,Baja (1/5),Mantener (farmacias universitarias; revisar canal)
+985,Incluido,v5 (OA no prioritarios),A Hybrid Temporal Convolutional Network and Transformer Model for Accurate and Scalable Sales Forecasting,Sí,No,Sí,No,No,2,Baja (2/5),Mantener (riesgo de sesgo alto)
+582,Incluido,v5 (OA no prioritarios),Revolutionizing Retail Analytics: Advancing Inventory and Customer Insight with AI,Sí,No,No,No,No,1,Baja (1/5),Mantener (calidad baja; pronóstico secundario)
+648,Incluido,v5 (OA no prioritarios),Demand Forecasting in Supply Chain Management for Rossmann Stores Using Weather Enhanced Deep Learning Model,Sí,No,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+674,Incluido,v5 (OA no prioritarios),ANALYSIS OF MACHINE LEARNING MODELS FOR FORECASTING RETAIL RESOURCES,No,Sí,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+701,Incluido,v5 (OA no prioritarios),Research on Pricing and Dynamic Replenishment Planning Strategies for Perishable Vegetables Based on the RF-GWO Model,Sí,Sí,No,No,No,2,Baja (2/5),Mantener
+716,Incluido,v5 (OA no prioritarios),Enhancing Time Series Product Demand Forecasting With Hybrid Attention-Based Deep Learning Models,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener (revisar sector)
+729,Incluido,v5 (OA no prioritarios),Bi-GRU-APSO: Bi-Directional Gated Recurrent Unit with Adaptive Particle Swarm Optimization Algorithm for Sales Forecasting in Multi-Channel Retail,Sí,Sí,No,Sí,Sí,4,Alta (4/5),Mantener
+741,Incluido,v5 (OA no prioritarios),Hybrid convolutional long short-term memory models for sales forecasting in retail,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener (revisar sector)
+789,Incluido,v4 (prioritarios),A Sporadic Classification and Regression-Based Approach to Intermittent Demand Forecasting in Smart Supply Chain,Sí,Sí,No,Sí,No,3,Media (3/5),Mantener
+794,Incluido,v5 (OA no prioritarios),Investigating Explanatory Variables Impact on Warehouse Demand Forecasting,No,Sí,Sí,Sí,No,3,Media (3/5),Mantener
+834,Incluido,v5 (OA no prioritarios),A neural network-based model for cross-border e-commerce supply chain demand forecasting and inventory optimization,No,Sí,Sí,No,No,2,Baja (2/5),Mantener (revisar sector)
+853,Incluido,v5 (OA no prioritarios),Inventory Prediction Using a Modified Multi-Dimensional Collaborative Wrapped Bi-Directional Long Short-Term Memory Model,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+919,Incluido,v5 (OA no prioritarios),A New Method for Cigarette Sales Forecasting Using Empirical Mode Decomposition and Long Short-Term Memory Network,No,Sí,No,No,No,1,Baja (1/5),Mantener (tabaco como FMCG; revisar)
+941,Incluido,v5 (OA no prioritarios),Applying Machine Learning and Statistical Forecasting Methods for Enhancing Pharmaceutical Sales Predictions,Sí,Sí,Sí,No,No,3,Media (3/5),Mantener
+533,Incluido,v5 (OA no prioritarios),Robust Sales forecasting Using Deep Learning with Static and Dynamic Covariates,Sí,Sí,Sí,Sí,No,4,Alta (4/5),Mantener
+541,Incluido,v4 (prioritarios),Investigating the Accuracy of Autoregressive Recurrent Networks Using Hierarchical Aggregation Structure-Based Data Partitioning,Sí,Sí,Sí,Sí,Sí,5,Alta (5/5),Mantener
+609,Incluido,v5 (OA no prioritarios),Forecasting System Analysis using Gated Recurrent Unit Neural Network,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+681,Incluido,v5 (OA no prioritarios),Testing Variants of LSTM Networks for a Production Forecasting Problem,No,Sí,No,No,No,1,Baja (1/5),"Mantener (revisar: pronóstico de producción, posible E6)"
+746,Incluido,v5 (OA no prioritarios),Applying Machine Learning in Retail Demand Prediction—A Comparison of Tree-Based Ensembles and Long Short-Term Memory-Based Deep Learning,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+766,Incluido,v5 (OA no prioritarios),DLSTM-SCM- A Dynamic LSTM-Based Framework for Smart Supply Chain Management,Sí,No,Sí,No,No,2,Baja (2/5),Mantener
+817,Incluido,v5 (OA no prioritarios),A Hybrid Bayesian-Genetic Algorithm Based Hyperparameter Optimization of a LSTM Network for Demand Forecasting of Retail Products,No,Sí,No,No,No,1,Baja (1/5),Mantener
+911,Incluido,v5 (OA no prioritarios),Demand Forecasting Models for Food Industry by Utilizing Machine Learning Approaches,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+629,Incluido,v5 (OA no prioritarios),Research on Apparel Retail Sales Forecasting Based on xDeepFM-LSTM Combined Forecasting Model,No,Sí,Sí,No,No,2,Baja (2/5),Mantener (moda como retail de consumo; revisar en validación)
+668,Incluido,v5 (OA no prioritarios),Improving Sales Forecasting Accuracy: A Tensor Factorization Approach with Demand Awareness,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+676,Incluido,v5 (OA no prioritarios),Machine Learning Applications in Supply Chain Management: A Deep Learning Model Using an Optimized LSTM Network for Demand Forecasting,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+751,Incluido,v5 (OA no prioritarios),Approaching sales forecasting using recurrent neural networks and transformers,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener
+944,Incluido,v5 (OA no prioritarios),A hybrid extreme learning machine model with harris hawks optimisation algorithm: an optimised model for product demand forecasting applications,Sí,Sí,Sí,No,Sí,4,Alta (4/5),Mantener (RNN como comparador; cumple IC3)
+1065,Incluido,v5 (OA no prioritarios),Research on retail demand forecasting based on deep learning,No,Sí,No,No,No,1,Baja (1/5),Mantener
+1073,Incluido,v5 (OA no prioritarios),A Large-Scale Ensemble Learning Framework for Demand Forecasting,Sí,No,Sí,Sí,Sí,4,Alta (4/5),Mantener
+1107,Incluido,v5 (OA no prioritarios),Comparative analysis of short-term demand predicting models using ARIMA and deep learning,No,Sí,Sí,No,No,2,Baja (2/5),Mantener
+1130,Incluido,v5 (OA no prioritarios),Research on Precise Demand Forecast of Retail Commodities Based on LSTM-ARIMA Joint Model,No,Sí,No,No,No,1,Baja (1/5),Mantener (calidad baja; revisar sector)
+1140,Incluido,v5 (OA no prioritarios),Research on sales Forecast based on XGBoost-LSTM algorithm Model,Sí,No,No,No,No,1,Baja (1/5),Mantener (calidad baja)
+1155,Incluido,v5 (OA no prioritarios),Demand forecasting of e-commerce enterprises based on horizontal federated learning from the perspective of sustainable development,Sí,Sí,No,No,No,2,Baja (2/5),Mantener
+1015,Incluido,v5 (OA no prioritarios),DeepAR: Probabilistic forecasting with autoregressive recurrent networks,Sí,Sí,Sí,Sí,No,4,Alta (4/5),Mantener (antecedente metodológico clave)

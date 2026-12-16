@@ -1,0 +1,5 @@
+sku,fecha,cantidad,sucursal,canal,precio_unitario,promocion
+7750182000123,2023-01-03,12,LIM-01,mayorista,2.50,0
+7750182000123,2023-01-05,4,AQP-01,bodega,2.70,0
+7750243000456,2023-01-05,1,LIM-01,autoservicio,18.90,1
+7750182000123,2023-01-16,6,LIM-01,bodega,2.50,0

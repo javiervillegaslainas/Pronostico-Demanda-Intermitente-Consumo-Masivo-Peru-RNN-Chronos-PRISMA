@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Si usas este código, los datos de la revisión o el protocolo, cita la tesis y este repositorio."
+title: "Modelos fundacionales de series de tiempo y arquitecturas recurrentes para el pronóstico de demanda intermitente en la distribución de consumo masivo del Perú: código, datos de la revisión PRISMA y protocolo"
+authors:
+  - family-names: "Villegas Lainas"
+    given-names: "Alex Javier"
+    affiliation: "Universidad Nacional Mayor de San Marcos"
+type: software
+license: MIT
+date-released: "2026-12-11"
+keywords:
+  - intermittent demand
+  - demand forecasting
+  - foundation models
+  - Chronos
+  - LSTM
+  - GRU
+  - systematic review
+  - PRISMA 2020
+  - fast-moving consumer goods
+  - Peru
+preferred-citation:
+  type: thesis
+  title: "Modelos fundacionales de series de tiempo y arquitecturas recurrentes para el pronóstico de demanda intermitente en la distribución de consumo masivo del Perú"
+  authors:
+    - family-names: "Villegas Lainas"
+      given-names: "Alex Javier"
+  institution:
+    name: "Universidad Nacional Mayor de San Marcos, Unidad de Posgrado de la Facultad de Ingeniería de Sistemas e Informática"
+    city: "Lima"
+    country: "PE"
+  year: 2026
+  thesis-type: "Tesis de maestría"

@@ -1,0 +1,12 @@
+﻿Tipo,Código,Criterio
+Inclusión,IC1,"Article o Conference paper, 2019–2026, inglés o español"
+Inclusión,IC2,"Pronóstico de demanda o ventas de productos de consumo masivo: retail, supermercados, FMCG/CPG, alimentos y bebidas, farmacia/medicamentos (no hospitalaria), distribución mayorista o minorista, e-commerce de bienes de consumo"
+Inclusión,IC3,"Usa como modelo de pronóstico (propuesto o comparado) una red recurrente (RNN, LSTM, GRU, DeepAR, Seq2Seq) o un modelo fundacional/LLM (Chronos, TimesFM, Moirai, TimeGPT, Lag-Llama, GPT, etc.)"
+Inclusión,IC4,Estudio primario con evaluación empírica del pronóstico
+Exclusión,E1–E4,Reglas automáticas de la fase 1 (ver versiones anteriores)
+Exclusión,E5,"Sector distinto de consumo masivo (automotriz, repuestos industriales o aeronáuticos, energía, salud hospitalaria y sangre, turismo, transporte, manufactura, construcción, bienes durables, food service) o sector no especificado en el resumen"
+Exclusión,E6,"No es un estudio de pronóstico de demanda (sistemas IoT/blockchain, precios, comportamiento del consumidor, recomendaciones, marcos conceptuales)"
+Exclusión,E7,"No usa RNN ni modelo fundacional como modelo de pronóstico (solo ML de árboles, transformer propio, etc.)"
+Exclusión,E8,Revisión o estudio no primario
+Nota,—,"Cribado asistido por IA (Claude) sobre título y resumen; el texto completo no fue accesible desde el entorno de trabajo. PRISMA 2020 exige que las decisiones sean verificadas por revisores humanos (idealmente dos, con kappa de Cohen) y que el uso de IA se declare en Métodos."
+Nota,Antecedente,"Columna ""Antecedente metodológico"": excluidos por sector pero útiles para la discusión (RNN/fundacionales en demanda intermitente)."

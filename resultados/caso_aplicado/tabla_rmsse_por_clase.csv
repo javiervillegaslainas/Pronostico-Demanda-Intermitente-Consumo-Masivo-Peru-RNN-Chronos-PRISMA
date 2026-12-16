@@ -1,0 +1,10 @@
+metodo,erratica,intermitente,irregular,suave
+Chronos-media,0.819,0.39,0.607,0.759
+Chronos-mediana,0.827,0.361,0.586,0.758
+Croston,0.832,0.686,0.754,0.77
+GRU,0.831,0.466,0.65,0.761
+LSTM,0.838,0.469,0.667,0.778
+MediaMovil13,0.836,0.408,0.597,0.747
+NaiveEstacional,1.092,0.791,0.964,1.044
+SBA,0.827,0.666,0.742,0.763
+TSB,0.824,0.419,0.601,0.742

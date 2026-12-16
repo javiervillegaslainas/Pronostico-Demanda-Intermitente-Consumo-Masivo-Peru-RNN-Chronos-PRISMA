@@ -1,0 +1,12 @@
+# Caso aplicado (src/, notebooks/)
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+torch>=2.2
+chronos-forecasting>=1.4
+jupyter
+# Análisis estadístico (scripts/analisis_he3.py)
+scipy>=1.11
+scikit-posthocs>=0.9
+# Lectura de la hoja de Excel de la revisión (opcional)
+openpyxl>=3.1

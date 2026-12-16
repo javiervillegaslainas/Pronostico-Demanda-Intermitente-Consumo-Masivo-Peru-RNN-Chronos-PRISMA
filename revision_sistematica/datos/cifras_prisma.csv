@@ -1,0 +1,14 @@
+﻿Fase,Concepto,n
+Identificación,"Registros de Scopus (2 dic 2026, cadena ampliada)",1161
+Identificación,Registros de otros métodos (búsqueda de citas),13
+Identificación,Duplicados eliminados,3
+Cribado,Registros cribados (Scopus),1158
+Cribado,Excluidos fase 1 (reglas E1–E4),340
+Cribado,"Excluidos fase 2 (resumen, E5–E8)",522
+Recuperación,Informes buscados (Scopus),296
+Recuperación,Informes no recuperados (Scopus),194
+Elegibilidad,Informes evaluados a texto completo (Scopus),102
+Elegibilidad,"Excluidos a texto completo (5 E5, 1 E6)",6
+Otros métodos,Excluidos por sector (E5) tras resumen,12
+Otros métodos,Informes no recuperados,1
+Inclusión,Estudios incluidos en la síntesis,96

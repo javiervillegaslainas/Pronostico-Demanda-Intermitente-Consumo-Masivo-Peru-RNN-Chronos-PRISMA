@@ -1,0 +1,7 @@
+﻿Criterio,Definición
+Q1 Datos descritos/accesibles,"El dataset está descrito (origen, tamaño, periodo) y es público o identificable"
+Q2 Baselines estadísticos o naive,"Compara contra métodos estadísticos de referencia (naive, ETS/ARIMA, Croston/SBA/TSB)"
+Q3 Validación temporal sin fuga,Usa holdout temporal u origen móvil; sin validación cruzada aleatoria que filtre el futuro
+Q4 Métrica escalada apta para intermitencia,"Reporta MASE, RMSSE, WRMSSE, WQL u otra métrica escalada (no solo MAPE/RMSE)"
+Q5 Prueba de significancia o varias corridas,"Reporta pruebas estadísticas (DM, Wilcoxon, Nemenyi, Friedman) o resultados de varias semillas/corridas"
+Puntaje,"Suma de Sí: 4–5 Alta, 3 Media, 0–2 Baja (riesgo de sesgo inverso)"
